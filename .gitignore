@@ -1,0 +1,18 @@
+# Python cache files
+*.pyc
+__pycache__/
+
+# Virtual environment
+env/
+
+# Database
+db.sqlite3
+
+# Environment variables
+.env
+
+# Logs
+*.log
+
+# Static files collected (optional)
+staticfiles/
